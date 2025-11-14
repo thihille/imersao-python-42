@@ -1,0 +1,68 @@
+# ============================
+# Python / FastAPI / SQLAlchemy / Docker
+# ============================
+
+# --- Python cache ---
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*$py.class
+
+# --- Ambientes virtuais ---
+.venv/
+env/
+venv/
+virtual_env/
+pip-wheel-metadata/
+*.egg-info/
+.eggs/
+
+# --- Pytest / Cache ---
+.pytest_cache/
+.cache/
+coverage.xml
+htmlcov/
+.tox/
+
+# --- Logs ---
+*.log
+*.out
+*.err
+
+# --- Banco de dados / Postgres ---
+# Diretórios locais de dados (ex: ./data/postgres/)
+data/
+*/data/
+*.db
+*.sqlite3
+
+# --- Docker ---
+# Volumes, containers e arquivos temporários
+docker-compose.override.yml
+docker-compose.yml~
+Dockerfile~
+*.pid
+*.sock
+
+# --- IDEs / Editores ---
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# --- macOS / Linux / Windows ---
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- Arquivos temporários ---
+tmp/
+temp/
+*.bak
+*.tmp
+
+# --- Notebooks / Relatórios temporários ---
+*.ipynb_checkpoints
+*.nbconvert.ipynb

@@ -1,0 +1,10 @@
+# Ferramentas para simular e interagir com AWS localmente
+awscli==1.33.0
+localstack-client==2.5
+boto3==1.34.118
+botocore==1.34.118
+localstack-cli
+
+# Utilitários opcionais (úteis em automação ou testes)
+pytest==8.3.3
+

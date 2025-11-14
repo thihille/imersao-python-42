@@ -1,0 +1,7 @@
+virtual-env
+virtual_env
+.mypy_cache/
+.ruff_cache/
+*cache*
+__pycache__
+lib64
